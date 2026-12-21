@@ -16,7 +16,7 @@ dependencies:
   flutter_riverpod: ^2.5.1
   flutter_secure_storage: ^9.2.2
   sqflite: ^2.3.3
-  path_provider: ^2.1.4
+  path_provider: ^2.1.7
   path: ^1.9.0
   shared_preferences: ^2.3.2
   fl_chart: ^0.69.0
@@ -25,7 +25,7 @@ dependencies:
   home_widget: ^0.7.0
   flutter_local_notifications: ^17.2.2
   # Used by the OpenAPI-generated client in lib/generated/api.
-  http: ^1.2.2
+  http: ^1.7.0
   wattbyte_system:
     path: packages/wattbyte_system
 
